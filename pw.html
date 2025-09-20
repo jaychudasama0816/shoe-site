@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title> FORGET PW. 
+</title>
+
+<style>
+	body
+		{
+			background-image: url('Gback2.png');
+		}
+		
+	.Balt
+		{ 
+			font-size: 100px;
+			font-weight: bold;
+			background-color: black; color: white; text-align: center;
+		}
+</style>
+
+</head>
+
+<body>
+
+	<h1 class="Balt"> FORGET PASSWORD  </h1>	
+
+<form action="pw2.html" method="post">
+	<table align="center" cellpadding="10">
+		<tr>
+			<td bgcolor="white">Username:
+			</td>
+			
+			<td> <input type="text" name="name" placeholder="Enter Username"
+						minlength="6">
+			</td>
+		</tr>
+		<br><br>
+		
+		<tr>
+			<td bgcolor="white">CONTACT NUMBER:
+			</td>
+			
+			<td> <input type="tel" name="CN" placeholder="Enter Phone Number" pattern="[0-9]{10}" maxlength="10" required>
+			</td>
+		
+			<td> <button> SEND OTP </button>
+			</td>
+		</tr>
+		<br><br>
+		
+		<tr>
+			<td bgcolor="white">ENTER OTP:
+			</td>
+			
+			<td> <input type="number" name="otp" placeholder="Enter OTP"
+						minlength="6">
+			</td>
+			
+		</tr>
+		<br><br>
+		
+		<tr>
+			<td bgcolor="white">Create A New Password:
+			</td>
+			
+			<td> <input type="Password" name="pw" placeholder="Enter Password" 
+						minlength="6" maxlength="15" required>
+			</td>
+		</tr>
+			
+		<tr>
+			<td colspan="2" align="right"> 
+				<input type="submit" value="CONFIRM" >
+			</td>
+		</tr>
+	</table>
+	</form>
+
+
+</body>
+
+</html>
